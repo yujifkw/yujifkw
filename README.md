@@ -89,7 +89,7 @@ Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. De
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/yujifkw/yujifkw/output/github-snake-dark.svg" width="100%" alt="Snake" />
+<img src="https://raw.githubusercontent.com/yujifkw/yujifkw/output/github-snake-dark.svg?v=2" width="100%" alt="Snake" />
 
 </div>
 
