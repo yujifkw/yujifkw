@@ -1,66 +1,95 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1a0b21,50:4a2158,100:d9a7c7&text=Yuji%20Furukawa&fontColor=F5E3E8&fontSize=52&fontAlignY=38&desc=Designer%20Gr%C3%A1fico%20%C2%B7%20Motion%20%C2%B7%20Dev%20%C2%B7%20Embarcados&descColor=E8C8D0&descSize=18&descAlignY=60" width="100%" alt="header" />
+<img src="assets/banner.png" width="100%" alt="Tensho — Yuji Furukawa" />
 
-<a href="https://github.com/yujifkw">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=D9A7C7&center=true&vCenter=true&width=560&lines=Design+que+se+move.;Identidade+visual+com+personalidade.;Motion+que+conta+hist%C3%B3rias." alt="typing" />
+<a href="https://yujifkw.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=19&duration=3400&pause=1100&color=E11D38&center=true&vCenter=true&width=680&lines=M%C3%BAsica+que+conta+hist%C3%B3rias.;Legendas+estilizadas+para+YouTube+(CC%2FYTT).;Design%2C+ilustra%C3%A7%C3%A3o+e+c%C3%B3digo." alt="Música que conta histórias. Legendas estilizadas para YouTube (CC/YTT). Design, ilustração e código." />
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/yujifkw/">
-  <img src="https://img.shields.io/badge/LinkedIn-yujifkw-D9A7C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjRDlBN0M3IiBkPSJNMTkgM2EyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMnptLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMzIgMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTN6TTYuODggOC41NmExLjY4IDEuNjggMCAwIDAgMS42OC0xLjY4YzAtLjkzLS43NS0xLjY5LTEuNjgtMS42OWExLjY5IDEuNjkgMCAwIDAtMS42OSAxLjY5YzAgLjkzLjc2IDEuNjggMS42OSAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN3oiLz48L3N2Zz4%3D&labelColor=2a1233" alt="LinkedIn" />
-</a>
-<img src="https://img.shields.io/badge/GitHub-yujifkw-D9A7C7?style=for-the-badge&logo=github&logoColor=D9A7C7&labelColor=2a1233" alt="GitHub" />
+<a href="https://www.linkedin.com/in/yujifkw/"><img src="https://img.shields.io/badge/LinkedIn-yujifkw-141419?style=for-the-badge&labelColor=E11D38&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://yujifkw.github.io/"><img src="https://img.shields.io/badge/Portfolio-yujifkw.github.io-141419?style=for-the-badge&labelColor=E11D38&logo=aboutdotme&logoColor=white" alt="Portfólio" /></a>
+<a href="https://github.com/yujifkw"><img src="https://img.shields.io/badge/GitHub-yujifkw-141419?style=for-the-badge&labelColor=E11D38&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:yujifkw@gmail.com"><img src="https://img.shields.io/badge/Email-yujifkw%40gmail.com-141419?style=for-the-badge&labelColor=E11D38&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## `> sobre_mim`
+## 01 · Sobre mim
 
-Designer gráfico e de motion que também escreve código, atuando na fronteira entre o visual e o técnico: do layout no Figma ao front-end funcionando, e do código ao circuito na bancada.
+Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. Designer gráfico e de motion que também escreve código e música, atuando na fronteira entre o visual e o técnico: do layout no Figma ao front-end funcionando, do código ao circuito na bancada, da letra à melodia.
 
-- Identidade visual, ilustração e motion graphics
-- Front-end com foco em interface e detalhe; back-end em evolução
-- Projetos embarcados com ESP32, Arduino e PIC
+- **Música** — composição de letras e melodias, músicas autorais e adaptações em português
+- **Legendas** — legendas estilizadas para YouTube (CC/YTT), com efeitos, tracking e karaokê
+- **Design** — identidade visual, ilustração, capas, thumbnails e motion graphics
+- **Código** — front-end com foco em interface e detalhe; back-end em evolução
+- **Embarcados** — projetos com ESP32, Arduino e PIC
 - Banco de dados: conhecimento conceitual, em aprendizado prático
 - Aprendizado contínuo de novas ferramentas e linguagens
 
 ---
 
-## `> stack`
+## 02 · Stack
 
-<p>
-  <code>Design &amp; Motion</code>&nbsp;&nbsp;
-  <img align="absmiddle" src="https://skillicons.dev/icons?i=ps,ai,ae,pr,figma&theme=dark" alt="design" />
-  &nbsp;&nbsp;&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/CLIP_STUDIO_PAINT-D9A7C7?style=for-the-badge&labelColor=2a1233&color=D9A7C7" alt="CLIP Studio Paint" />
-</p>
+**Design & Motion**
 
-<p>
-  <code>Código&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>&nbsp;&nbsp;
-  <img align="absmiddle" src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,html,css,lua&theme=dark" alt="languages" />
-</p>
+![Photoshop](https://img.shields.io/badge/Photoshop-F4F2EE?style=flat-square&logo=adobephotoshop&logoColor=0A0A0C)
+![Illustrator](https://img.shields.io/badge/Illustrator-F4F2EE?style=flat-square&logo=adobeillustrator&logoColor=0A0A0C)
+![After Effects](https://img.shields.io/badge/After_Effects-F4F2EE?style=flat-square&logo=adobeaftereffects&logoColor=0A0A0C)
+![Premiere](https://img.shields.io/badge/Premiere-F4F2EE?style=flat-square&logo=adobepremierepro&logoColor=0A0A0C)
+![Figma](https://img.shields.io/badge/Figma-F4F2EE?style=flat-square&logo=figma&logoColor=0A0A0C)
+![Clip Studio Paint](https://img.shields.io/badge/Clip_Studio_Paint-F4F2EE?style=flat-square&logo=clipstudiopaint&logoColor=0A0A0C)
 
-<p>
-  <code>Ferramentas&nbsp;&nbsp;&nbsp;&nbsp;</code>&nbsp;&nbsp;
-  <img align="absmiddle" src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,arduino,nodejs&theme=dark" alt="tools" />
-  &nbsp;&nbsp;&nbsp;&nbsp;<img align="absmiddle" src="https://img.shields.io/badge/Google_Antigravity-D9A7C7?style=for-the-badge&logo=google&logoColor=D9A7C7&labelColor=2a1233&color=D9A7C7" alt="Google Antigravity" />
-</p>
+**Código**
+
+![C](https://img.shields.io/badge/C-F4F2EE?style=flat-square&logo=c&logoColor=0A0A0C)
+![C++](https://img.shields.io/badge/C%2B%2B-F4F2EE?style=flat-square&logo=cplusplus&logoColor=0A0A0C)
+![Python](https://img.shields.io/badge/Python-F4F2EE?style=flat-square&logo=python&logoColor=0A0A0C)
+![TypeScript](https://img.shields.io/badge/TypeScript-F4F2EE?style=flat-square&logo=typescript&logoColor=0A0A0C)
+![JavaScript](https://img.shields.io/badge/JavaScript-F4F2EE?style=flat-square&logo=javascript&logoColor=0A0A0C)
+![HTML](https://img.shields.io/badge/HTML-F4F2EE?style=flat-square&logo=html5&logoColor=0A0A0C)
+![CSS](https://img.shields.io/badge/CSS-F4F2EE?style=flat-square&logo=css&logoColor=0A0A0C)
+![Lua](https://img.shields.io/badge/Lua-F4F2EE?style=flat-square&logo=lua&logoColor=0A0A0C)
+
+**Ferramentas**
+
+![Git](https://img.shields.io/badge/Git-F4F2EE?style=flat-square&logo=git&logoColor=0A0A0C)
+![GitHub](https://img.shields.io/badge/GitHub-F4F2EE?style=flat-square&logo=github&logoColor=0A0A0C)
+![VS Code](https://img.shields.io/badge/VS_Code-F4F2EE?style=flat-square&logo=visualstudiocode&logoColor=0A0A0C)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-F4F2EE?style=flat-square&logo=visualstudio&logoColor=0A0A0C)
+![Arduino](https://img.shields.io/badge/Arduino-F4F2EE?style=flat-square&logo=arduino&logoColor=0A0A0C)
+![Node.js](https://img.shields.io/badge/Node.js-F4F2EE?style=flat-square&logo=nodedotjs&logoColor=0A0A0C)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-F4F2EE?style=flat-square&logo=google&logoColor=0A0A0C)
+
+**Música & Legendas**
+
+![Aegisub](https://img.shields.io/badge/Aegisub-F4F2EE?style=flat-square&logo=aegisub&logoColor=0A0A0C)
+![YTSubConverter](https://img.shields.io/badge/YTSubConverter-F4F2EE?style=flat-square&logoColor=0A0A0C)
 
 ---
 
-## `> estatísticas`
+## 03 · Projetos
+
+| Projeto | Sobre | Links |
+| :--- | :--- | :--- |
+| **Aegisub Tensho Edition** | Aegisub para quem legenda edits, AMVs e nerdcore: prévia do YouTube dentro do editor, exportação YTT e TenshoScripts integrado. Instalador para Windows 10/11. | [![v0.5.0](https://img.shields.io/badge/v0.5.0-E11D38?style=flat-square&labelColor=0A0A0C&logo=windows&logoColor=F4F2EE)](https://github.com/yujifkw/Aegisub-Tensho-Edition/releases/latest) [![GitHub](https://img.shields.io/badge/GitHub-141419?style=flat-square&labelColor=E11D38&logo=github&logoColor=white)](https://github.com/yujifkw/Aegisub-Tensho-Edition) |
+| **TenshoScripts** | Toolkit de automação para Aegisub, feito para legendadores de nerdcore e AMV. | [![GitHub](https://img.shields.io/badge/GitHub-141419?style=flat-square&labelColor=E11D38&logo=github&logoColor=white)](https://github.com/yujifkw/Aegisub-TenshoScripts) |
+| **MestrarRPG** | Plataforma para mestrar RPG online: mesas, campanhas, convites por link, rolador de dados e tempo real. | `em desenvolvimento` |
+| **Portfólio** | Música, legendas, design e código em um só lugar. | [![Site](https://img.shields.io/badge/Site-141419?style=flat-square&labelColor=E11D38&logo=googlechrome&logoColor=white)](https://yujifkw.github.io/) |
+
+---
+
+## 04 · Estatísticas
 
 <div align="center">
 
-<br/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yujifkw&background=0A0A0C&ring=E11D38&fire=E11D38&currStreakLabel=E11D38&currStreakNum=F4F2EE&sideNums=F4F2EE&sideLabels=C9C5BC&dates=8B8792&stroke=272730&border=272730" alt="Sequência de contribuições" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yujifkw&background=1a0b21&ring=B57BC4&fire=D9A7C7&currStreakLabel=D9A7C7&currStreakNum=F5E3E8&sideNums=F5E3E8&sideLabels=E8C8D0&dates=9a7aa6&stroke=3b1747&border=3b1747" alt="streak" />
+<br/><br/>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/yujifkw/yujifkw/output/github-snake-dark.svg" width="100%" alt="snake" />
+<img src="https://raw.githubusercontent.com/yujifkw/yujifkw/output/github-snake-dark.svg" width="100%" alt="Snake" />
 
 </div>
 
@@ -68,10 +97,15 @@ Designer gráfico e de motion que também escreve código, atuando na fronteira 
 
 <div align="center">
 
-<a href="https://www.instagram.com/o.tenshy/"><img src="https://api.iconify.design/mdi/instagram.svg?color=%23D9A7C7" height="36" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/otenshy"><img src="https://api.iconify.design/simple-icons/x.svg?color=%23D9A7C7" height="30" alt="X" /></a>
+<a href="https://www.linkedin.com/in/yujifkw/"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%23E11D38" height="30" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/o.tenshy/"><img src="https://api.iconify.design/mdi/instagram.svg?color=%23E11D38" height="30" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/otenshy"><img src="https://api.iconify.design/simple-icons/x.svg?color=%23E11D38" height="26" alt="X" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.behance.net/otenshy"><img src="https://api.iconify.design/mdi/behance.svg?color=%23E11D38" height="30" alt="Behance" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.youtube.com/@otenshy"><img src="https://api.iconify.design/mdi/youtube.svg?color=%23E11D38" height="30" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://open.spotify.com/artist/0VdDXC1iv29nNA0W8M0WiQ"><img src="https://api.iconify.design/mdi/spotify.svg?color=%23E11D38" height="30" alt="Spotify" /></a>
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:d9a7c7,50:4a2158,100:1a0b21&section=footer" width="100%" alt="footer" />
+<img src="assets/footer.png" width="100%" alt="Tensho — Yuji Furukawa · yujifkw.github.io" />
 
 </div>
