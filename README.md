@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/yujifkw/"><img src="https://img.shields.io/badge/LinkedIn-yujifkw-141419?style=for-the-badge&labelColor=E11D38&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://yujifkw.github.io/"><img src="https://img.shields.io/badge/Portfolio-yujifkw.github.io-141419?style=for-the-badge&labelColor=E11D38&logo=aboutdotme&logoColor=white" alt="Portfólio" /></a>
+<a href="https://yujifkw.github.io/"><img src="https://img.shields.io/badge/Site-yujifkw.github.io-141419?style=for-the-badge&labelColor=E11D38&logo=aboutdotme&logoColor=white" alt="Portfólio" /></a>
 <a href="https://github.com/yujifkw"><img src="https://img.shields.io/badge/GitHub-yujifkw-141419?style=for-the-badge&labelColor=E11D38&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:yujifkw@gmail.com"><img src="https://img.shields.io/badge/Email-yujifkw%40gmail.com-141419?style=for-the-badge&labelColor=E11D38&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -33,7 +33,7 @@ Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. De
 
 ## 02 · Stack
 
-**Design & Motion**
+![Design & Motion](https://img.shields.io/badge/DESIGN_%26_MOTION-E11D38?style=flat-square)
 
 ![Photoshop](https://img.shields.io/badge/Photoshop-F4F2EE?style=flat-square&logo=adobephotoshop&logoColor=0A0A0C)
 ![Illustrator](https://img.shields.io/badge/Illustrator-F4F2EE?style=flat-square&logo=adobeillustrator&logoColor=0A0A0C)
@@ -42,7 +42,7 @@ Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. De
 ![Figma](https://img.shields.io/badge/Figma-F4F2EE?style=flat-square&logo=figma&logoColor=0A0A0C)
 ![Clip Studio Paint](https://img.shields.io/badge/Clip_Studio_Paint-F4F2EE?style=flat-square&logo=clipstudiopaint&logoColor=0A0A0C)
 
-**Código**
+![Código](https://img.shields.io/badge/C%C3%93DIGO-E11D38?style=flat-square)
 
 ![C](https://img.shields.io/badge/C-F4F2EE?style=flat-square&logo=c&logoColor=0A0A0C)
 ![C++](https://img.shields.io/badge/C%2B%2B-F4F2EE?style=flat-square&logo=cplusplus&logoColor=0A0A0C)
@@ -53,7 +53,7 @@ Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. De
 ![CSS](https://img.shields.io/badge/CSS-F4F2EE?style=flat-square&logo=css&logoColor=0A0A0C)
 ![Lua](https://img.shields.io/badge/Lua-F4F2EE?style=flat-square&logo=lua&logoColor=0A0A0C)
 
-**Ferramentas**
+![Ferramentas](https://img.shields.io/badge/FERRAMENTAS-E11D38?style=flat-square)
 
 ![Git](https://img.shields.io/badge/Git-F4F2EE?style=flat-square&logo=git&logoColor=0A0A0C)
 ![GitHub](https://img.shields.io/badge/GitHub-F4F2EE?style=flat-square&logo=github&logoColor=0A0A0C)
@@ -63,7 +63,7 @@ Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. De
 ![Node.js](https://img.shields.io/badge/Node.js-F4F2EE?style=flat-square&logo=nodedotjs&logoColor=0A0A0C)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-F4F2EE?style=flat-square&logo=google&logoColor=0A0A0C)
 
-**Música & Legendas**
+![Música & Legendas](https://img.shields.io/badge/M%C3%9ASICA_%26_LEGENDAS-E11D38?style=flat-square)
 
 ![Aegisub](https://img.shields.io/badge/Aegisub-F4F2EE?style=flat-square&logo=aegisub&logoColor=0A0A0C)
 ![YTSubConverter](https://img.shields.io/badge/YTSubConverter-F4F2EE?style=flat-square&logoColor=0A0A0C)
