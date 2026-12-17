@@ -74,7 +74,7 @@ Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. De
 
 | Projeto | Sobre | Links |
 | :--- | :--- | :--- |
-| **Aegisub Tensho Edition** | Aegisub para quem legenda edits, AMVs e nerdcore: prévia do YouTube dentro do editor, exportação YTT e TenshoScripts integrado. Instalador para Windows 10/11. | [![v0.5.0](https://img.shields.io/badge/v0.5.0-E11D38?style=flat-square&labelColor=0A0A0C&logo=windows&logoColor=F4F2EE)](https://github.com/yujifkw/Aegisub-Tensho-Edition/releases/latest) [![GitHub](https://img.shields.io/badge/GitHub-141419?style=flat-square&labelColor=E11D38&logo=github&logoColor=white)](https://github.com/yujifkw/Aegisub-Tensho-Edition) |
+| **Aegisub Tensho Edition** | Aegisub para quem legenda edits, AMVs e nerdcore: prévia do YouTube dentro do editor, exportação YTT e TenshoScripts integrado. Instalador para Windows 10/11. | [![Download](https://img.shields.io/badge/Download-141419?style=flat-square&labelColor=E11D38&logo=windows&logoColor=white)](https://github.com/yujifkw/Aegisub-Tensho-Edition/releases/latest) [![GitHub](https://img.shields.io/badge/GitHub-141419?style=flat-square&labelColor=E11D38&logo=github&logoColor=white)](https://github.com/yujifkw/Aegisub-Tensho-Edition) |
 | **TenshoScripts** | Toolkit de automação para Aegisub, feito para legendadores de nerdcore e AMV. | [![GitHub](https://img.shields.io/badge/GitHub-141419?style=flat-square&labelColor=E11D38&logo=github&logoColor=white)](https://github.com/yujifkw/Aegisub-TenshoScripts) |
 | **MestrarRPG** | Plataforma para mestrar RPG online: mesas, campanhas, convites por link, rolador de dados e tempo real. | `em desenvolvimento` |
 | **Portfólio** | Música, legendas, design e código em um só lugar. | [![Site](https://img.shields.io/badge/Site-141419?style=flat-square&labelColor=E11D38&logo=googlechrome&logoColor=white)](https://yujifkw.github.io/) |
@@ -86,10 +86,6 @@ Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. De
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=yujifkw&background=0A0A0C&ring=E11D38&fire=E11D38&currStreakLabel=E11D38&currStreakNum=F4F2EE&sideNums=F4F2EE&sideLabels=C9C5BC&dates=8B8792&stroke=272730&border=272730" alt="Sequência de contribuições" />
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/yujifkw/yujifkw/output/github-snake-dark.svg?v=2" width="100%" alt="Snake" />
 
 </div>
 
