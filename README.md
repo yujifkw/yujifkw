@@ -61,7 +61,13 @@ Sou **Yuji Furukawa**, criador do **Tensho** (@otenshy) e do **@oGuriTrash**. De
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-F4F2EE?style=flat-square&logo=visualstudio&logoColor=0A0A0C)
 ![Arduino](https://img.shields.io/badge/Arduino-F4F2EE?style=flat-square&logo=arduino&logoColor=0A0A0C)
 ![Node.js](https://img.shields.io/badge/Node.js-F4F2EE?style=flat-square&logo=nodedotjs&logoColor=0A0A0C)
-![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-F4F2EE?style=flat-square&logo=google&logoColor=0A0A0C)
+
+![Agentes de IA](https://img.shields.io/badge/AGENTES_DE_IA-E11D38?style=flat-square)
+
+![Antigravity](https://img.shields.io/badge/Antigravity-F4F2EE?style=flat-square&logo=google&logoColor=0A0A0C)
+![Claude Code](https://img.shields.io/badge/Claude_Code-F4F2EE?style=flat-square&logo=claude&logoColor=0A0A0C)
+![OpenCode](https://img.shields.io/badge/OpenCode-F4F2EE?style=flat-square&logo=opencode&logoColor=0A0A0C)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-F4F2EE?style=flat-square&logo=deepseek&logoColor=0A0A0C)
 
 ![Música & Legendas](https://img.shields.io/badge/M%C3%9ASICA_%26_LEGENDAS-E11D38?style=flat-square)
 
